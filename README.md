@@ -1,5 +1,12 @@
 # Eight Second Argument
 
+[![MasterRed](https://img.shields.io/badge/MasterRed-Play%20smarter%20%7C%20Know%20more-DB353A?labelColor=141416)](https://github.com/masterred92) ![WoW: Forever](https://img.shields.io/badge/WoW%3A%20Forever-Interface%2016001-C8A165?labelColor=141416) ![Independent developer](https://img.shields.io/badge/Independent-Developer-E7E7EA?labelColor=141416)
+
+**See the shared Ice Lance and Fire Blast cooldown decision.**
+
+[Download on CurseForge](https://www.curseforge.com/wow/addons/eight-second-argument) · [Frost Mage Suite](https://github.com/masterred92/FrostMageSuite) · [All MasterRed addons](https://github.com/masterred92)
+
+
 A tiny Frost Mage box for **WoW: Forever** (Interface 16001). Version 1.0.1. Part of Kenny's Frost Suite, and it works alone.
 
 Official Nov 2, 2026 notes gave Ice Lance **an 8-second cooldown shared with Fire Blast**. The game's own data agrees: every
